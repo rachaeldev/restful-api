@@ -1,2 +1,2 @@
 #/usr/bin/bash
-print("hello my name is python")
+print("im a winner")
